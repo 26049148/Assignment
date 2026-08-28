@@ -2,6 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
+//Mavhetha Murendeni 26049148
 package com.mycompany.main;
 
 /**
@@ -281,7 +282,7 @@ public class Products {
                     break; 
                 }
                 else if(stock == 'n'){
-                    System.out.println("Stock level left unchanged.");
+                    System.out.println("Stock level  unchanged.");
                     break; 
                 }
                 else{
